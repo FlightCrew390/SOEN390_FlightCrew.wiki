@@ -5,6 +5,7 @@ Campus Guide Mobile App
 Team: Flight Crew
 
 # Documentation Index
+## Sprint 1
 1. [Introduction](01.-Introduction)
 2. [Requirements](02.-Requirements)
 3. [Release Planning](03.-Release-Planning)
